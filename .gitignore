@@ -1,0 +1,10 @@
+# Mendix Specific
+/deployment/
+/releases/
+/log/
+/.gradle/
+build/
+bin/
+*.mpr.lock
+*.lock
+.DS_Store
